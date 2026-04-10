@@ -1,0 +1,50 @@
+# Functional Design Plan - Crowdfunding Platform
+
+## Plan Overview
+Design detailed business logic, domain entities, and business rules for the crowdfunding platform.
+
+## Design Questions
+
+### Question 1
+The PRD uses Spanish for campaign statuses (borrador, activa, financiada, vencida, cancelada, rechazada). What language should be used in the code and database?
+
+A) English statuses (draft, active, funded, expired, cancelled, rejected)
+B) Spanish statuses as in the PRD (borrador, activa, financiada, vencida, cancelada, rechazada)
+X) Other (please describe after [Answer]: tag below)
+
+[Answer]: 
+
+### Question 2
+How should self-contribution prevention work with display names (no auth)?
+
+A) Exact match - "Juan" and "juan" are different users (can contribute to each other's campaigns)
+B) Case-insensitive match - "Juan" and "juan" are the same user (cannot contribute to each other)
+X) Other (please describe after [Answer]: tag below)
+
+[Answer]: 
+
+### Question 3
+What UI styling approach do you prefer for the frontend?
+
+A) Tailwind CSS (utility-first)
+B) CSS Modules (scoped styles)
+C) A component library (shadcn/ui, MUI, Ant Design)
+X) Other (please describe after [Answer]: tag below)
+
+[Answer]: 
+
+---
+
+## Execution Plan
+
+- [ ] **Step 1**: Define domain entities with attributes and relationships
+- [ ] **Step 2**: Define business rules and validation logic
+- [ ] **Step 3**: Define business logic model (state machine, workflows, algorithms)
+- [ ] **Step 4**: Define frontend component specifications (props, state, interactions)
+- [ ] **Step 5**: Validate design completeness against PRD acceptance criteria
+
+### Artifacts to Produce
+- [ ] `domain-entities.md` - Entity definitions, relationships, database schema
+- [ ] `business-rules.md` - Validation rules, constraints, business policies
+- [ ] `business-logic-model.md` - State machine, workflows, algorithms
+- [ ] `frontend-components.md` - Component specs, state, interactions, forms
